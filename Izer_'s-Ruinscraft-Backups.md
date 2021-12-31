@@ -1,5 +1,6 @@
 # Info:
 All important and relevant coordinates are in the first file, the TXT file, as well as this . Also included is the last Ruinscraft Hub, some locations on MCAtlas, and some Plots and the Spawn of MCPlots.
+**_NOTIFY ME IF YOU RUN INTO ANY ISSUES OR PROBLEMS. DISCORD: ঔৣ C Drive#2101. EMAIL: izerstorm@gmail.com._**
 
 # Included:
 

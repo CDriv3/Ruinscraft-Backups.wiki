@@ -25,9 +25,9 @@ Spawn location coordinates also included in TXT file mentioned above.\
 Cheats Enabled.
 Includes saved locations for:
 
--Rio Paru (Izer_'s town) and surrounding area (**_-6762.5 80 -185.5_**)
--Liquid (LilFuxGiven's town) and surrounding area (**_-10971.5 73.5 -5602.5_**)
--Iron Mine in the location of Kamloops (Izer_) (**_-14677 94 -6090.5_**)
+-Rio Paru (Izer_'s town) and surrounding area (**_-6762.5 80 -185.5_**)\
+-Liquid (LilFuxGiven's town) and surrounding area (**_-10971.5 73.5 -5602.5_**)\
+-Iron Mine in the location of Kamloops (Izer_) (**_-14677 94 -6090.5_**)\
 -GoldShock's base (**_-9490 64 -106_**)
 
 Town and Area location coordinates also included in TXT file mentioned above.

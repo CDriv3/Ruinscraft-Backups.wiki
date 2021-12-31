@@ -9,6 +9,8 @@ Includes coordinates for all saved location coordinates for Hub, MCAtlas, and MC
 **Everything in this file is included in this page. The TXT file is just for your convenience, allowing access offline and off this page.**
 [TXT File - Google Drive Download](https://drive.google.com/file/d/1Xs-F1oe7UCNWODh8XNzrzHhAOVXYprAD/view?usp=sharing)
 
+***
+
 ## Ruinscraft Hub:
 Cheats Enabled.
 Latest and last Ruinscraft Hub.
@@ -17,6 +19,8 @@ Latest and last Ruinscraft Hub.
 
 Spawn location coordinates also included in TXT file mentioned above.
 [RC Latest Hub - Google Drive Download](https://drive.google.com/file/d/1DF9MAlxw2rsC8fBBtS3vfgaqlSA3BvdY/view?usp=sharing)
+
+***
 
 ## Ruinscraft MCAtlas:
 Cheats Enabled.
@@ -29,6 +33,8 @@ Includes saved locations for:
 
 Town and Area location coordinates also included in TXT file mentioned above.
 [RC MCAtlas - Google Drive Download](https://drive.google.com/file/d/163dbBnpFyCZqPjWDez0OjWT4PQVtDNk6/view?usp=sharing)
+
+***
 
 ## Ruinscraft MCPlots:
 Cheats Enabled.
